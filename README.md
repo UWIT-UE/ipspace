@@ -2,7 +2,7 @@
 UE IP Address Space Usage
 This presents the IP address space usage for UW and Cloud networks.
 
-The UW network data is from [KB0038600](https://uwconnect.uw.edu/now/nav/ui/classic/params/target/kb%3Fid%3Dkb_article_view%26sysparm_article%3DKB0038600)
+The UW network data is from https://uwit.atlassian.net/wiki/x/A4LhAg
 
 The GCP and AWS network information will be automated.
 
