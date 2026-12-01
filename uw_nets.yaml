@@ -1,5 +1,6 @@
 uw:
-  wiki: "https://uwit.atlassian.net/wiki/x/A4LhAg"
+  kba: "KB0038600"
+  kba_url : "https://uwconnect.uw.edu/now/nav/ui/classic/params/target/kb%3Fid%3Dkb_article_view%26sysparm_article%3DKB0038600"
   public:
     ipv4:
       # Major Blocks
